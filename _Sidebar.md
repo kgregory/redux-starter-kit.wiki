@@ -1,3 +1,1 @@
-This is the sidebar!
-
-It's on the side!
+[[Important Questions|Questions]] - ask/answer away!
