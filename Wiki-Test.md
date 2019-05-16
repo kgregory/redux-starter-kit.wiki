@@ -1,1 +1,1 @@
-Welcome to the redux-starter-kit wiki!
+This page is the content of this test wiki page
